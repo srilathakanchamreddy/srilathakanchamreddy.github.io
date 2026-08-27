@@ -262,4 +262,17 @@ footer p {
     }
 
 }
+/* Picture Gallery */
+
+.gallery {
+    text-align: center;
+}
+
+.gallery img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #2563eb;
+}
 ```
