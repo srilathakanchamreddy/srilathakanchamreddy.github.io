@@ -1,0 +1,265 @@
+```css
+/* General page styling */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+
+/* Navigation */
+
+nav {
+    background: #172554;
+    color: white;
+    padding: 15px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav h2 {
+    margin: 0;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+
+/* Hero */
+
+.hero {
+    min-height: 420px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #172554,
+        #2563eb
+    );
+
+    color: white;
+}
+
+.hero-text {
+    max-width: 800px;
+}
+
+.intro {
+    font-size: 20px;
+    margin-bottom: 0;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 5px 0;
+}
+
+.hero h3 {
+    font-size: 22px;
+    font-weight: normal;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 25px;
+    background: white;
+    color: #172554;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.button:hover {
+    transform: scale(1.05);
+}
+
+
+/* Main sections */
+
+.section {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 0 25px;
+}
+
+.section > h2 {
+    color: #172554;
+    font-size: 30px;
+    border-bottom: 3px solid #2563eb;
+    padding-bottom: 8px;
+    margin-bottom: 25px;
+}
+
+
+/* Cards */
+
+.card,
+.project-card,
+.interest {
+    background: white;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover,
+.project-card:hover,
+.interest:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.card h3,
+.project-card h3 {
+    color: #1d4ed8;
+    margin-top: 0;
+}
+
+.card h4 {
+    margin-bottom: 5px;
+}
+
+.date {
+    color: #666;
+    font-style: italic;
+}
+
+
+/* Skills */
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills-container span {
+    background: #dbeafe;
+    color: #1e3a8a;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.skills-container span:hover {
+    background: #2563eb;
+    color: white;
+}
+
+
+/* Project */
+
+.project-card {
+    border-left: 5px solid #2563eb;
+}
+
+.technologies {
+    font-weight: bold;
+    color: #1d4ed8;
+}
+
+
+/* Interests */
+
+.interest-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.interest {
+    margin: 0;
+}
+
+.interest h3 {
+    color: #1d4ed8;
+}
+
+
+/* Contact */
+
+.contact {
+    text-align: center;
+}
+
+.contact a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.contact a:hover {
+    text-decoration: underline;
+}
+
+
+/* Footer */
+
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 60px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+
+/* Mobile screens */
+
+@media (max-width: 700px) {
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .interest-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+```
